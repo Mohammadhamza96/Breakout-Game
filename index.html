@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breakout Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Breakout Game</h1>
+    <canvas id="gameCanvas"></canvas>
+    <div id="infoPanel">
+        <span id="scoreDisplay">Score: 0</span>
+        <span id="livesDisplay">Lives: 3</span>
+        <button onclick="restartGame()">Restart</button>
+        <button onclick="togglePause()">Pause/Resume</button>
+    </div>
+    <script src="breakout.js"></script>
+</body>
+</html>

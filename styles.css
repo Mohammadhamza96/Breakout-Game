@@ -1,0 +1,28 @@
+body {
+    text-align: center;
+    background-color: #111;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    margin-top: 20px;
+}
+
+#gameCanvas {
+    background-color: #000;
+    border: 5px solid skyblue;
+    display: block;
+    margin: 20px auto;
+}
+
+#infoPanel {
+    margin: 10px;
+}
+
+button {
+    margin: 0 10px;
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+}
